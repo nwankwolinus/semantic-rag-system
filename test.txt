@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. 
+These processes include learning, reasoning, and self-correction. 
+Machine learning is a subset of AI that focuses on building systems that learn from data. 
+Deep learning is a subset of machine learning using neural networks with many layers.
+Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language.
