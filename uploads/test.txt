@@ -1,0 +1,7 @@
+Artificial Intelligence and Machine Learning
+
+Artificial intelligence (AI) is transforming many industries. Machine learning is a subset of AI that enables computers to learn from data without being explicitly programmed.
+
+Deep learning uses neural networks with multiple layers to process complex patterns. Natural language processing helps computers understand human language.
+
+Applications of AI include image recognition, speech recognition, autonomous vehicles, and recommendation systems. The field continues to evolve rapidly.

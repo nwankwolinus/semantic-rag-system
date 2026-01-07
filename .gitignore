@@ -1,44 +1,36 @@
-# Create .gitignore file
-New-Item -ItemType File -Path .gitignore -Force
-
-# Or copy this content
-@"
-# RAG System .gitignore
-
-# Environment files
+# Environment variables
 .env
-.env.local
-.env.*.local
 
 # Node modules
 node_modules/
 
-# Upload directories
-uploads/
-rag_data/
+# ChromaDB
+chroma_db/
 
-# ChromaDB data
-chroma-data/
-*.chromadb
-*.sqlite
-*.sqlite3
+# RAG data
+rag_data/
 
 # Logs
 *.log
-logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# IDE files
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
-# Temporary files
-tmp/
-temp/
-*.tmp
-"@ | Out-File -FilePath .gitignore -Encoding UTF8
+# Build
+dist/
+build/
+
+# Cache
+.cache/
+.transformers-cache/
